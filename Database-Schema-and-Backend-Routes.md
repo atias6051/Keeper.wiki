@@ -1,5 +1,7 @@
 ![image](https://user-images.githubusercontent.com/25631795/226453875-93034a58-d5e6-4950-b668-d074ec53b0be.png)
 
+## For phase 1 on the project tables Event and Invites will not be implemented
+
 ### Backend Routes
 ## Users
 `GET /api/users/`
