@@ -38,12 +38,17 @@
 
 ### User dashboard
  * As a logged in admin user i want to see the company dashboard `/dashboard/`.
-  *I want to have access to all company customers, users, services, estimates and invoices
+  * I want to have access to all company customers, users, services, estimates and invoices
  * As a logged in non admin user i want to see the personal user dashboard `/dashboard/`.
-  *I want to have access to all customers, all services and only the current users estimates and invoices
+  * I want to have access to all customers, all services and only the current users estimates and invoices
 
-### Creating services
+### Creating and Deleting services
 * As a logged in admin user and non admin user i want to be able to create new services
-*Only admin user can edit and delete services
+* Only admin user can edit and delete services
+
+### Adding new customer, updating and deleting
+ * Admin and non admin users can create/add new customers
+ * Admin and non admin users can edit/update existing customers
+ * Only admin user can delete customers
 
 
