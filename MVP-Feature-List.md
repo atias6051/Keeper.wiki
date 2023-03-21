@@ -11,33 +11,31 @@ Keeper is a business bookkeeping and team management online service that help bu
 
 ## 2.Company account
  * Crerating a new company is the only way for a user to sing up without a company invite
- * The Creator of a company account will automatically get admin access to company page
- * User invited by the company will have limited access to company info and full access to all user specific info
- * Admin user can update company info, update services, invite new users to join the company account, delete users and have all access non admin users get
+ * The Creator of a company account will be the only user in the company that can delete the company record
+ * User invited by the company will have full access to company features (full CRUD for estimates,services,customers,invites) except deleting company record.
+ *user can update company info, update services, invite new users to join the company account. only company owner can delete users from company
 
 ## 3.Services
  * All user can create and add new services to their perspective company account
- * Only admin can delete and update/edit existing services
- * All users have full access for reading and using their perspective company services
+ * All users can update and delete company services
 
 ## 4.customers
  * All user can add and create and update new customers for their company
- * All users can edit and update customers
- * Only admin user can delete customers information
+ * All users can edit, update and delete customers
 
 ## 5.Estimates
  * All users can create new estimates
  * Estiamtes must use and belong to existing customers or will automatically create new customer on submit
- * Only admin user can delete estimates
- * All users can only edit and see their own estimates.
- * Admin user can Read Update Delete all users estimates
+ * All users can create ,delete, read and update company estimates
 
-# Future Features
+
 ## 6.User Invites
- * Admin user can create an invitation for new users to join the company
- * Admin user can see, update and delete or deactivate all invites
+ * All users can create an invitation for new users to join the company
+ * User can see, update and delete or deactivate all invites
  * Non admin users can only sign up using an invitation code and their unique email address
 
+
+# Future Features
 ## 7.Events
  * Admin user can create events for all other users in the company
  * Non admin users can see all of their events
