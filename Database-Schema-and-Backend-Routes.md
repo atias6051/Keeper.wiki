@@ -23,46 +23,46 @@
  * Logs out a user
 
 ## Company
-`POST /api/company/`
+`POST /api/company`
 * Creates a new company
 
-`GET /api/company/:id`
+`GET /api/company`
  * Gets the information of a company by id
 
-`PUT /api/company/:id`
+`PUT /api/company`
  * Updates company #id info
 
-`DELETE /api/company/:id`
+`DELETE /api/company`
 * Deletes a company by id
 
 ## Services
-`GET api/company/:id/services`
+`GET api/services`
  * Gets all services of a company
 
 `POST api/company/:id/services`
  * Creates new company service
 
-`GET api/company/:id/services/:id`
+`GET api/services/:id`
  * Gets information of a specific service by id
 
-`DELETE api/company/:id/services/:id`
+`DELETE api/services/:id`
  * Deletes a service by id
 
 ## Customers
-`GET api/company/:id/customers`
+`GET api/customers`
  * Gets all customers of a company
 
-`POST api/company/:id/customers`
+`POST api/customers`
  * Creates new company customer
 
-`GET api/company/:id/customers/:id`
+`GET api/customers/:id`
  * Gets information of a specific customer by id
 
-`DELETE api/company/:id/customers/:id`
+`DELETE api/customers/:id`
  * Deletes a customer by id
 
 ## Estiamtes
-`GET api/company/:id/estimates`
+`GET api/estimates`
  * Gets all estimates of a company or only users owned estimates for non admin users
 
 `POST api/company/:id/estimates`
