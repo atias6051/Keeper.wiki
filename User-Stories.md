@@ -43,12 +43,16 @@
   * I want to have access to all customers, all services and only the current users estimates and invoices
 
 ### Creating and Deleting services
-* As a logged in admin user and non admin user i want to be able to create new services
-* Only admin user can edit and delete services
+* As a logged in user  i want to be able to create new services
+* As a logged in user i want to be able to update and delete services
 
 ### Adding new customer, updating and deleting
- * Admin and non admin users can create/add new customers
- * Admin and non admin users can edit/update existing customers
- * Only admin user can delete customers
+ * All users can create/add new customers
+ * All users can edit/update existing customers
+ * All users can delete customers
 
+### User invites
+* All logged in user can invite new users to join the company
+* All logged in users can deactivate and delete invites
+* Only company creator can remove/delete users from company
 
